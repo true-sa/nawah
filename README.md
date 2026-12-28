@@ -17,7 +17,7 @@ We built an environment that brings Android apps together with compatible Window
 
 
 
-<p><a href="assets/en-home-rafiq.png"><img src="assets/en-home-rafiq.png" alt="Nawah home screen with Rafiq" width="230"></a> <a href="assets/en-apps.png"><img src="assets/en-apps.png" alt="Nawah app drawer and tools" width="230"></a></p>
+<p><a href="assets/en-apps-system.png"><img src="assets/en-apps-system.png" alt="Nawah app drawer and tools" width="230"></a></p>
 
 Screenshots of Nawah.
 
@@ -49,7 +49,7 @@ A file manager that brings Android, Windows, and Linux environments together. We
 
 
 
-<p><a href="assets/ar-files-browse.png"><img src="assets/ar-files-browse.png" alt="Nawah file manager showing storage locations (Arabic UI)" width="230"></a></p>
+<p><a href="assets/en-files-browse.png"><img src="assets/en-files-browse.png" alt="Nawah file manager showing storage locations" width="230"></a></p>
 
 ### Nawah Installer
 
@@ -57,7 +57,7 @@ We built an installer that goes beyond an install button. It understands signatu
 
 
 
-<p><a href="assets/ar-installer-signature.png"><img src="assets/ar-installer-signature.png" alt="App signature and installed version preview (Arabic UI)" width="230"></a></p>
+<p><a href="assets/en-installer-signature.png"><img src="assets/en-installer-signature.png" alt="App signature and installed version preview" width="230"></a></p>
 
 ### Advanced Access
 
@@ -84,8 +84,6 @@ We aim to have Rafiq accompany you during play to offer guidance when you need i
 **Games running in Nawah**
 
 <a href="assets/hitman2-gameplay-controls.png"><img src="assets/hitman2-gameplay-controls.png" alt="HITMAN 2 with Nawah touch controls" width="650"></a>
-
-<p><a href="assets/nawah-games-library.png"><img src="assets/nawah-games-library.png" alt="Nawah Games library" width="230"></a> <a href="assets/openttd-gameplay.png"><img src="assets/openttd-gameplay.png" alt="OpenTTD running in Nawah" width="230"></a></p>
 
 ### Terminal
 
