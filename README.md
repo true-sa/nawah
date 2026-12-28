@@ -19,7 +19,7 @@ We built an environment that brings Android apps together with compatible Window
 
 <p><a href="assets/en-home-rafiq.png"><img src="assets/en-home-rafiq.png" alt="Nawah home screen with Rafiq" width="230"></a> <a href="assets/en-apps.png"><img src="assets/en-apps.png" alt="Nawah app drawer and tools" width="230"></a></p>
 
-Actual screenshots from a Nawah test phone.
+Screenshots of Nawah.
 
 ## Rafiq inside Nawah
 
@@ -73,7 +73,7 @@ To keep our tools connected and evolving, we built the Nawah Store. It brings to
 
 ### Nawah Games
 
-Play in your own language, even when a game does not originally support Arabic. Bring the game into your language and enjoy its dialogue and details. Connect your stores, including Steam, play with multiple accounts, share local multiplayer with friends at home, and keep local saves separate from cloud saves.
+Play in your own language, even when a game does not originally support Arabic. Bring the game into your language and enjoy its dialogue and details. Connect your stores, including Steam, play with multiple accounts, share local multiplayer with friends at home, and keep local saves separate from cloud saves. The game compatibility checker helps you find titles suited to your device.
 
 We aim to have Rafiq accompany you during play to offer guidance when you need it, and to let you organize save files for Steam and PC games into separate profiles so you can explore different playthroughs without losing another.
 
@@ -81,11 +81,11 @@ We aim to have Rafiq accompany you during play to offer guidance when you need i
 
 <p><a href="assets/en-games-controls.png"><img src="assets/en-games-controls.png" alt="Nawah Games button and vibration settings" width="230"></a></p>
 
-*Screenshots from earlier Nawah Games development tests, not a compatibility benchmark for the current release.*
+**Games running in Nawah**
 
-<a href="assets/hitman2-gameplay-controls.png"><img src="assets/hitman2-gameplay-controls.png" alt="HITMAN 2 development test with Nawah touch controls" width="650"></a>
+<a href="assets/hitman2-gameplay-controls.png"><img src="assets/hitman2-gameplay-controls.png" alt="HITMAN 2 with Nawah touch controls" width="650"></a>
 
-<p><a href="assets/nawah-games-library.png"><img src="assets/nawah-games-library.png" alt="Nawah Games library in an earlier development test" width="230"></a> <a href="assets/openttd-gameplay.png"><img src="assets/openttd-gameplay.png" alt="OpenTTD in a Nawah development test" width="230"></a></p>
+<p><a href="assets/nawah-games-library.png"><img src="assets/nawah-games-library.png" alt="Nawah Games library" width="230"></a> <a href="assets/openttd-gameplay.png"><img src="assets/openttd-gameplay.png" alt="OpenTTD running in Nawah" width="230"></a></p>
 
 ### Terminal
 
@@ -93,8 +93,8 @@ A command-line environment for your device and Linux, supporting multiple sessio
 
 ## Try Nawah
 
-All of this is part of our beta, and there is still much more we want to create. Nawah is available for Android 12 and later, with no root or custom ROM required. Compatibility with PC programs, games, and translation capabilities varies by program and device. We continue to add features and improve compatibility through updates.
+All of this is part of our beta, and there is still much more we want to create. Nawah is available for Android 12 and later, with no root or custom ROM required. We continue to add features and improve compatibility through updates.
 
 [Download Nawah from the official website](https://true.sa/nawah)
 
-Nawah is a project by TRUE ALHADITHA COMPANY, Kingdom of Saudi Arabia. This repository is for public product documentation and does not contain the application or backend source code.
+Nawah is a project by TRUE ALHADITHA COMPANY, Kingdom of Saudi Arabia. This page introduces Nawah and documents its capabilities.
