@@ -81,6 +81,12 @@
 
 <p><a href="assets/ar-games-controls.png"><img src="assets/ar-games-controls.png" alt="إعدادات التحكم بالألعاب" width="230"></a></p>
 
+*لقطات من اختبارات تطوير سابقة لألعاب نواة، وليست قياسًا للتوافق مع الإصدار الحالي.*
+
+<a href="assets/hitman2-gameplay-controls.png"><img src="assets/hitman2-gameplay-controls.png" alt="اختبار HITMAN 2 مع أزرار تحكم نواة" width="650"></a>
+
+<p><a href="assets/nawah-games-library.png"><img src="assets/nawah-games-library.png" alt="مكتبة ألعاب نواة خلال اختبار سابق" width="230"></a> <a href="assets/openttd-gameplay.png"><img src="assets/openttd-gameplay.png" alt="اختبار تشغيل OpenTTD في نواة" width="230"></a></p>
+
 ### الطرفية
 
 بيئة سطر أوامر لجهازك ولينكس، تدعم عدة جلسات في الوقت نفسه، وصفّ مفاتيح تصمّمه على طريقتك، وتحريك المؤشر بسهولة، والتنبيه عند انتهاء الأمر.

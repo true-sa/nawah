@@ -81,6 +81,12 @@ We aim to have Rafiq accompany you during play to offer guidance when you need i
 
 <p><a href="assets/en-games-controls.png"><img src="assets/en-games-controls.png" alt="Nawah Games button and vibration settings" width="230"></a></p>
 
+*Screenshots from earlier Nawah Games development tests, not a compatibility benchmark for the current release.*
+
+<a href="assets/hitman2-gameplay-controls.png"><img src="assets/hitman2-gameplay-controls.png" alt="HITMAN 2 development test with Nawah touch controls" width="650"></a>
+
+<p><a href="assets/nawah-games-library.png"><img src="assets/nawah-games-library.png" alt="Nawah Games library in an earlier development test" width="230"></a> <a href="assets/openttd-gameplay.png"><img src="assets/openttd-gameplay.png" alt="OpenTTD in a Nawah development test" width="230"></a></p>
+
 ### Terminal
 
 A command-line environment for your device and Linux, supporting multiple sessions, a key row you can arrange to suit your workflow, convenient cursor navigation, and notifications when a command finishes.
